@@ -1,0 +1,20 @@
+{
+  "name": "liverun-js",
+  "version": "1.0.0",
+  "description": "Implementation of Cloudflare Browser (Live Run) as a proxy.",
+  "keywords": [
+    "proxy",
+    "cloudflare",
+    "browserrun"
+  ],
+  "license": "MIT",
+  "author": "haektalks",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --env-file=.env index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
